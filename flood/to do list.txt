@@ -1,0 +1,16 @@
+MVP system
+	-Add extra cash for win streak
+
+Remove prop descriptions?
+	-Unsure if I want to do this, maybe just comment out
+
+Teams system
+	-Allow players to create a team
+	-Random red vs blue rounds? Get assigned a random team
+
+Time based rewards
+	-extra 1 point of max HP per hour played, up to a max of 50?
+
+prop prices
+	-randomize per round
+	-make sure player pretty consistently profits
